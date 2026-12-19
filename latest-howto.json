@@ -1,7 +1,7 @@
 {
- "version": "1.0.2",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.2.zip",
- "sha256": "13b1a8071044886087e517a9470b8c943a5ebcbc989e048e7f4c411562f9ebbc",
- "size": 73906,
- "notes": "定时任务改用系统 /usr/bin/python3（避免随沙箱运行时变动失效）；安装默认每 6 小时检查并自动更新，可 --no-auto / --every 调整"
+ "version": "1.0.3",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.3.zip",
+ "sha256": "82f9d036f2398e4ba6363ba58d11fc781a037887aefbb1b0d31a7955b6b4f913",
+ "size": 74102,
+ "notes": "自动更新加降级保护（远端版本低于本机不降级）；CDN 版本清单加缓存穿透，避免读到旧清单"
 }
