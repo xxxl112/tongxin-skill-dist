@@ -40,13 +40,13 @@ python3 -c "import urllib.request,zipfile,io,os,subprocess,sys;b=urllib.request.
 ## 安装（一条命令）
 
 ```bash
-python3 -c "import urllib.request,zipfile,io,os,subprocess,sys;b=urllib.request.urlopen('https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-howto-skill-1.0.6.zip',timeout=180).read();zipfile.ZipFile(io.BytesIO(b)).extractall('/tmp/txh_install');subprocess.run([sys.executable,'/tmp/txh_install/tongxin-howto/install.py'])"
+python3 -c "import urllib.request,zipfile,io,os,subprocess,sys;b=urllib.request.urlopen('https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-howto-skill-1.0.7.zip',timeout=180).read();zipfile.ZipFile(io.BytesIO(b)).extractall('/tmp/txh_install');subprocess.run([sys.executable,'/tmp/txh_install/tongxin-howto/install.py'])"
 ```
 
 装完直接问「怎么去点评」。
 
-- 压缩包直链：`https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.6.zip`
-- 国内加速：`https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-howto-skill-1.0.6.zip`
+- 压缩包直链：`https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.7.zip`
+- 国内加速：`https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-howto-skill-1.0.7.zip`
 - 版本清单（自更新用）：`https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/latest-howto.json`
 
 ## 升级
@@ -87,7 +87,7 @@ python3 <技能目录>/scripts/howto.py "你新加的问题"
 - 问得越具体越准：带上应用名或功能页名（「宿舍点评」比「点评」准）。
 
 ### 不想跑命令，手动装
-1. 下载 `tongxin-howto-skill-1.0.6.zip`，双击解压，得到一个 `tongxin-howto` 文件夹；
+1. 下载 `tongxin-howto-skill-1.0.7.zip`，双击解压，得到一个 `tongxin-howto` 文件夹；
 2. 把这个文件夹拖进技能目录：
    - macOS：`~/Library/Application Support/Doubao/Default/.doubao/agent_mode/workspace/.user_skills`
    - 该目录不存在的，先打开豆包进一次「办公 / 工作模式」再找；
@@ -108,3 +108,19 @@ python install.py --dest "C:\Users\你的用户名\AppData\Roaming\Doubao\.douba
 ```
 
 定时自动更新在 Windows 上不自动挂（会打印一条计划任务命令，可自行添加）。
+
+---
+
+## 直接把这段话发给 AI，让它替你装
+
+> 帮我装一个豆包技能 `tongxin-howto`：
+> 1）下载 `https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-howto-skill-1.0.7.zip` 到临时目录并解压；
+> 2）运行解压出来的 `tongxin-howto/install.py`（macOS 用 `python3`，Windows 用 `python` 或 `py`）；
+> 3）装完把安装路径告诉我，并运行 `scripts/howto.py "怎么去点评"` 验证能答；
+> 4）如果提示找不到技能目录，先帮我打开豆包进一次「办公 / 工作模式」，再重试。
+
+Windows 若自动找目录失败，加参数：`--dest "%APPDATA%\Doubao\.doubao\agent_mode\workspace\.user_skills"`。
+
+## Windows 下的两条差异
+- 技能目录在 `%APPDATA%\Doubao\.doubao\agent_mode\workspace\.user_skills`（安装器已自动识别）；
+- 定时自动更新不挂系统服务，会打印一条计划任务命令，可自行加到「任务计划程序」。

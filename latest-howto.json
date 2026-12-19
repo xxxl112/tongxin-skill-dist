@@ -1,7 +1,7 @@
 {
- "version": "1.0.6",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.6.zip",
- "sha256": "867c8292e840a3f3044ed89b1cd1e17efc7265ccf1c7f2b5e1f8592b28489489",
- "size": 74544,
- "notes": "自动更新分类更准（“远端更低/无需动作”不再记为失败）；多源取最高版本；安装即挂每 6 小时定时检查"
+ "version": "1.0.7",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.7.zip",
+ "sha256": "57bcd0890c1bbb08bef8ec718fbc6b19d04d28902f00e3123b536a2ee208b393",
+ "size": 74761,
+ "notes": "安装器支持 Windows（%APPDATA%\\Doubao 下的技能目录自动识别），macOS/Linux/Windows 同一条命令；可把安装指令直接发给 AI 代装"
 }
