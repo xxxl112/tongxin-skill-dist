@@ -1,7 +1,7 @@
 {
- "version": "1.0.5",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.5.zip",
- "sha256": "2b2013b2cbecd58a4f8c6f9546a1aa1f3c38305832eedc29ff685ab5faea8d7e",
- "size": 74522,
- "notes": "多源取最高版本（GitHub API 优先）避免各 CDN 缓存时间不同导致读到旧版本；安装包同样多源兜底"
+ "version": "1.0.6",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.6.zip",
+ "sha256": "867c8292e840a3f3044ed89b1cd1e17efc7265ccf1c7f2b5e1f8592b28489489",
+ "size": 74544,
+ "notes": "自动更新分类更准（“远端更低/无需动作”不再记为失败）；多源取最高版本；安装即挂每 6 小时定时检查"
 }
