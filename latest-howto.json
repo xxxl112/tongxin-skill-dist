@@ -1,7 +1,7 @@
 {
- "version": "1.0.3",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.3.zip",
- "sha256": "82f9d036f2398e4ba6363ba58d11fc781a037887aefbb1b0d31a7955b6b4f913",
- "size": 74102,
- "notes": "自动更新加降级保护（远端版本低于本机不降级）；CDN 版本清单加缓存穿透，避免读到旧清单"
+ "version": "1.0.4",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.4.zip",
+ "sha256": "2e80f6d36187b56648097d207304df5652d39b3a5bf7be4db59f88b1d961d754",
+ "size": 74388,
+ "notes": "版本清单与安装包多源兜底（raw / fastly / jsDelivr / GitHub API），网络受限也不至于卡在旧版本；仍有降级保护"
 }
