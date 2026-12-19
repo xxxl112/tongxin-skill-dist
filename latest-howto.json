@@ -1,7 +1,7 @@
 {
- "version": "1.0.0",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.0.zip",
- "sha256": "aa70522d0c044cccc5c75d1e154e35973e9023adde4da8dafb3270e01dd4f1ce",
- "size": 71318,
- "notes": "首个版本：同心共育操作问答，自带脱敏语料离线检索；本机有知识库版时自动交给它答得更全；支持 update.py 自更新与自行追加语料"
+ "version": "1.0.1",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.1.zip",
+ "sha256": "8612aececcb8791591cb87844cd6304ca92ec3ab066f1a7aa97ccb7915b5f6a2",
+ "size": 73881,
+ "notes": "新增定时自动更新：安装即挂 launchd，每 6 小时查一次 latest-howto.json，有新版自动下载校验覆盖，保留本地补充语料；install.py 支持 --no-auto / --every"
 }
