@@ -5,16 +5,17 @@
 ## 安装（一条命令）
 
 ```bash
-python3 -c "import urllib.request,zipfile,io,os,subprocess,sys;b=urllib.request.urlopen('https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-data-query-skill-1.9.4.zip',timeout=180).read();zipfile.ZipFile(io.BytesIO(b)).extractall('/tmp/txq_install');subprocess.run([sys.executable,'/tmp/txq_install/tongxin-data-query/install.py'])"
+python3 -c "import urllib.request,zipfile,io,os,subprocess,sys;b=urllib.request.urlopen('https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-data-query-skill-1.9.5.zip',timeout=180).read();zipfile.ZipFile(io.BytesIO(b)).extractall('/tmp/txq_install');subprocess.run([sys.executable,'/tmp/txq_install/tongxin-data-query/install.py'])"
 ```
 
 装完按提示填平台账号（只存本机），然后直接问「今日点评统计」。
 
-- 压缩包直链：`https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-1.9.4.zip`
-- 国内加速：`https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-data-query-skill-1.9.4.zip`
+- 压缩包直链：`https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-1.9.5.zip`
+- 国内加速：`https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-data-query-skill-1.9.5.zip`
 
 ## 说明
 
 - 只读：只调查询接口，不改平台数据。
 - 不含账号密码，首次使用需本人账号。
 - 没有专属接口的应用用内置 pageq 打开页面取数兜底。
+- 完整性校验：包内带发布清单，入口脚本启动时比对文件哈希，被改动即拒绝运行（退出码 9），开销 1 毫秒级。查状态：`"$PY" "$S/guard.py" --status`
