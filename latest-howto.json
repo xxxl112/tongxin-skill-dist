@@ -1,0 +1,7 @@
+{
+ "version": "1.0.0",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.0.zip",
+ "sha256": "aa70522d0c044cccc5c75d1e154e35973e9023adde4da8dafb3270e01dd4f1ce",
+ "size": 71318,
+ "notes": "首个版本：同心共育操作问答，自带脱敏语料离线检索；本机有知识库版时自动交给它答得更全；支持 update.py 自更新与自行追加语料"
+}
