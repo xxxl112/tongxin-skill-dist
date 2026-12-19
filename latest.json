@@ -1,0 +1,7 @@
+{
+ "version": "1.9.8",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-1.9.8.zip",
+ "sha256": "dabbafbd74f577a8adbac185dff44e90d513e3ded4a7a0aecdeb409c7b485fe6",
+ "size": 245264,
+ "notes": "登录态复用改为接口探测（不再被慢首页误判失效，连续 4 次复用 1.3s）；401 自动重登一次；新增 update.py 自更新；云端上报默认关闭"
+}
