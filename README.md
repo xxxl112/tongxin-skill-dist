@@ -40,13 +40,13 @@ python3 -c "import urllib.request,zipfile,io,os,subprocess,sys;b=urllib.request.
 ## 安装（一条命令）
 
 ```bash
-python3 -c "import urllib.request,zipfile,io,os,subprocess,sys;b=urllib.request.urlopen('https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-howto-skill-1.0.4.zip',timeout=180).read();zipfile.ZipFile(io.BytesIO(b)).extractall('/tmp/txh_install');subprocess.run([sys.executable,'/tmp/txh_install/tongxin-howto/install.py'])"
+python3 -c "import urllib.request,zipfile,io,os,subprocess,sys;b=urllib.request.urlopen('https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-howto-skill-1.0.5.zip',timeout=180).read();zipfile.ZipFile(io.BytesIO(b)).extractall('/tmp/txh_install');subprocess.run([sys.executable,'/tmp/txh_install/tongxin-howto/install.py'])"
 ```
 
 装完直接问「怎么去点评」。
 
-- 压缩包直链：`https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.4.zip`
-- 国内加速：`https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-howto-skill-1.0.4.zip`
+- 压缩包直链：`https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-howto-skill-1.0.5.zip`
+- 国内加速：`https://cdn.jsdelivr.net/gh/xxxl112/tongxin-skill-dist@main/tongxin-howto-skill-1.0.5.zip`
 - 版本清单（自更新用）：`https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/latest-howto.json`
 
 ## 升级
