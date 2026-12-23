@@ -1,10 +1,10 @@
 {
- "version": "2.2.13",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.13.zip",
- "sha256": "aa199cf6203f6e129164ee7af5400789d2a6d06cccb9917033a623acb95cb71d",
- "size": 274833,
- "filename": "tongxin-data-query-skill-2.2.13.zip",
+ "version": "2.2.14",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.14.zip",
+ "sha256": "ff6f2faae3e309a77da30eae89f28297c7c00475b4270e7ce1173347e36feeff",
+ "size": 275151,
+ "filename": "tongxin-data-query-skill-2.2.14.zip",
  "released": "2026-12-23",
  "pageq": "1.9.19",
- "notes": "用的时候顺手查更新（pageq --check-update，平时用完提示、结果缓存6小时）；扫码窗口跟随真实视口+二维码兜底图；登录态复用与续期保活；续期并发加锁、令牌落盘即600；操作指引快照身份证手机号打码"
+ "notes": "技能卡描述改商务可读并写明首次扫码登录一次后长期免登；首次使用改为扫码优先，本机无账号文件时 login 自动弹扫码窗并提示"
 }
