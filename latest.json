@@ -1,7 +1,10 @@
 {
- "version": "1.9.8",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-1.9.8.zip",
- "sha256": "dabbafbd74f577a8adbac185dff44e90d513e3ded4a7a0aecdeb409c7b485fe6",
- "size": 245264,
- "notes": "登录态复用改为接口探测（不再被慢首页误判失效，连续 4 次复用 1.3s）；401 自动重登一次；新增 update.py 自更新；云端上报默认关闭"
+ "version": "2.2.9",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.9.zip",
+ "sha256": "ab9511e903d45d66e820f4c07ee8fa39850ca3725001e886a928d119bd8a9b12",
+ "size": 273176,
+ "filename": "tongxin-data-query-skill-2.2.9.zip",
+ "released": "2026-12-23",
+ "pageq": "1.9.18",
+ "notes": "用的时候顺手查更新（pageq --check-update，平时用完提示、结果缓存6小时）；扫码窗口跟随真实视口+二维码兜底图；登录态复用与续期保活；续期并发加锁、令牌落盘即600；操作指引快照身份证手机号打码"
 }
