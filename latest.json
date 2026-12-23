@@ -1,10 +1,10 @@
 {
- "version": "2.2.15",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.15.zip",
- "sha256": "97f2fd211d00ef759800a7cd480cdbbf7c422f795f8599d27a91347adafa6964",
- "size": 278310,
- "filename": "tongxin-data-query-skill-2.2.15.zip",
+ "version": "2.2.16",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.16.zip",
+ "sha256": "221c7b2002f94b094d4100693bb26f6703a2b2c1a97db3eb5198bd24336f41db",
+ "size": 278681,
+ "filename": "tongxin-data-query-skill-2.2.16.zip",
  "released": "2026-12-23",
  "pageq": "1.9.19",
- "notes": "无登录态时按固定话术引导扫码登录（不索要账号密码）；命令退出时自动查版本，发现新版提示升级或用新包"
+ "notes": "无登录态引导扫码；用时自动查版本并提示升级；主缓存缺机构号时回退按机构登录态，避免误报未登录；更新检查始终问仓库API取最大版本"
 }
