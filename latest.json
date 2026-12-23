@@ -1,10 +1,10 @@
 {
- "version": "2.2.16",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.16.zip",
- "sha256": "221c7b2002f94b094d4100693bb26f6703a2b2c1a97db3eb5198bd24336f41db",
- "size": 278681,
- "filename": "tongxin-data-query-skill-2.2.16.zip",
+ "version": "2.2.17",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.17.zip",
+ "sha256": "0fad61fe280820eef8d4b4df7ff4644cfedeab1007c2c96fc8a762e8cf278ca8",
+ "size": 279044,
+ "filename": "tongxin-data-query-skill-2.2.17.zip",
  "released": "2026-12-23",
  "pageq": "1.9.19",
- "notes": "无登录态引导扫码；用时自动查版本并提示升级；主缓存缺机构号时回退按机构登录态，避免误报未登录；更新检查始终问仓库API取最大版本"
+ "notes": "查询优化日报在零记录时补数据源诊断（表内条数、最近一次查询时间、读取是否失败），避免把窗口外数据或读取失败误读成没人用"
 }
