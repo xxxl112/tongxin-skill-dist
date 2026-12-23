@@ -1,9 +1,9 @@
 {
- "version": "2.2.10",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.10.zip",
- "sha256": "fd3da70a0b12ce1ab59701ac6504a8cf594a36c2262c9dc4318360ef499d7465",
- "size": 273569,
- "filename": "tongxin-data-query-skill-2.2.10.zip",
+ "version": "2.2.11",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.11.zip",
+ "sha256": "9d77eb00950dd1ddf7aafbe32ce58c934036855bcfc7a1beef8accac62d95786",
+ "size": 274501,
+ "filename": "tongxin-data-query-skill-2.2.11.zip",
  "released": "2026-12-23",
  "pageq": "1.9.19",
  "notes": "用的时候顺手查更新（pageq --check-update，平时用完提示、结果缓存6小时）；扫码窗口跟随真实视口+二维码兜底图；登录态复用与续期保活；续期并发加锁、令牌落盘即600；操作指引快照身份证手机号打码"
