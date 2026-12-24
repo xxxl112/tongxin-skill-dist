@@ -1,12 +1,12 @@
 {
- "version": "2.2.20",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.20.zip",
- "sha256": "f2ad8e6fe809f1b769cc048a1b0a6a7198a0341bde6373526df8b6b9a5e4d03e",
- "size": 281072,
- "filename": "tongxin-data-query-skill-2.2.20.zip",
+ "version": "2.2.21",
+ "filename": "tongxin-data-query-skill-2.2.21.zip",
+ "size": 279721,
+ "sha256": "7c62656b2a957ad2d98b15e2563257444780cc578f695eb093ef250355d5736f",
  "released": "2026-12-24",
  "pageq": "1.9.19",
- "notes": "禁止跨机构/跨校区取数（客户端硬拦）；登录态带续期令牌，过期自动续上，扫一次长期免扫；下载优先用 api_url（raw 在国内常被墙）",
- "api_url": "https://api.github.com/repos/xxxl112/tongxin-skill-dist/contents/tongxin-data-query-skill-2.2.20.zip?ref=main",
- "page_url": "https://github.com/xxxl112/tongxin-skill-dist/blob/main/tongxin-data-query-skill-2.2.20.zip"
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.21.zip",
+ "api_url": "https://api.github.com/repos/xxxl112/tongxin-skill-dist/contents/tongxin-data-query-skill-2.2.21.zip?ref=main",
+ "page_url": "https://github.com/xxxl112/tongxin-skill-dist/blob/main/tongxin-data-query-skill-2.2.21.zip",
+ "notes": "云主机/服务器可无窗口扫码（--no-window，二维码存图发手机扫）；出口自签证书自动回退；安装包文件名带 UTF-8 标志，Linux/Windows 解压不再乱码。含跨机构/跨校区取数硬拦、登录态自动续期。"
 }
