@@ -6,5 +6,7 @@
  "filename": "tongxin-data-query-skill-2.2.20.zip",
  "released": "2026-12-24",
  "pageq": "1.9.19",
- "notes": "禁止跨机构/跨校区取数（客户端硬拦）；登录态带续期令牌，过期自动续上，扫一次长期免扫"
+ "notes": "禁止跨机构/跨校区取数（客户端硬拦）；登录态带续期令牌，过期自动续上，扫一次长期免扫；下载优先用 api_url（raw 在国内常被墙）",
+ "api_url": "https://api.github.com/repos/xxxl112/tongxin-skill-dist/contents/tongxin-data-query-skill-2.2.20.zip?ref=main",
+ "page_url": "https://github.com/xxxl112/tongxin-skill-dist/blob/main/tongxin-data-query-skill-2.2.20.zip"
 }
