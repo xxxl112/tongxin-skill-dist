@@ -1,10 +1,10 @@
 {
- "version": "2.2.17",
- "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.17.zip",
- "sha256": "0fad61fe280820eef8d4b4df7ff4644cfedeab1007c2c96fc8a762e8cf278ca8",
- "size": 279044,
- "filename": "tongxin-data-query-skill-2.2.17.zip",
- "released": "2026-12-23",
+ "version": "2.2.18",
+ "url": "https://raw.githubusercontent.com/xxxl112/tongxin-skill-dist/main/tongxin-data-query-skill-2.2.18.zip",
+ "sha256": "76eee9f23f07917df5dbf9d3a8ed6964fd00f383133e5701d187f6793ed851b6",
+ "size": 279232,
+ "filename": "tongxin-data-query-skill-2.2.18.zip",
+ "released": "2026-12-24",
  "pageq": "1.9.19",
- "notes": "查询优化日报在零记录时补数据源诊断（表内条数、最近一次查询时间、读取是否失败），避免把窗口外数据或读取失败误读成没人用"
+ "notes": "查询前先生成口径：缺学校、缺对象、缺时间范围时先问清再查，不默认假设；其余同 2.2.17"
 }
